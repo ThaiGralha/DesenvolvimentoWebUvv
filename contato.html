@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Contato</title>
+</head>
+<body background="imagens/fundo.png" style="margin-top:60px; text-align:center">
+
+<center>
+
+<table>
+<tr>
+    <td><a href="index.html">Início</a></td>
+    <td><a href="curriculo.html">Currículo</a></td>
+    <td><a href="site.html">GitHub</a></td>
+    <td><a href="servicos.html">Serviços</a></td>
+    <td><a href="contato.html">Contato</a></td>
+</tr>
+</table>
+
+<h1>Formulário de Contato</h1>
+
+<form>
+
+<table border="1" cellpadding="10" cellspacing="0" style="margin:auto; width:80%;">
+<tr>
+    
+    <td valign="top" width="50%">
+        <table border="0" width="100%">
+            <tr>
+                <th style="border:1px solid black;">Informações Pessoais</th>
+            </tr>
+            <tr>
+                <td style="text-align:left;">
+                    Nome Completo:<br><input type="text" name="nome" style="width:95%;"><br><br>
+                    Telefone:<br><input type="tel" name="telefone" style="width:95%;"><br><br>
+                    Você é:<br>
+                    <input type="radio" name="tipo" value="fisica"> Pessoa Física
+                    <input type="radio" name="tipo" value="juridica"> Pessoa Jurídica
+                </td>
+            </tr>
+        </table>
+    </td>
+
+    <td valign="top" width="50%">
+        <table border="0" width="100%">
+            <tr>
+                <th style="border:1px solid black;">Informações Adicionais</th>
+            </tr>
+            <tr>
+                <td style="text-align:left;">
+                    Melhor horário de contato:<br>
+                    <select name="horario" style="width:100%;">
+                        <option>Manhã</option>
+                        <option>Tarde</option>
+                        <option>Noite</option>
+                    </select><br><br>
+                    Tipo de serviço:<br>
+                    <input type="checkbox" name="servico" value="estatico"> Site Estático<br>
+                    <input type="checkbox" name="servico" value="dinamico"> Site Dinâmico<br>
+                    <input type="checkbox" name="servico" value="avancado"> Site Avançado
+                </td>
+            </tr>
+        </table>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="2" valign="top">
+        <table border="0" width="100%">
+            <tr>
+                <th>Descrição</th>
+            </tr>
+            <tr>
+                <td style="text-align:left;">
+                    <textarea name="descricao" rows="5" style="width:98%;"></textarea>
+                </td>
+            </tr>
+        </table>
+    </td>
+</tr>
+</table>
+
+<br>
+<input type="submit" value="Enviar">
+
+<p><strong>Obrigada pelo contato!</strong></p>
+
+</form>
+
+</center>
+</body>
+</html>
